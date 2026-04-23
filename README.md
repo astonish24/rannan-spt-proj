@@ -142,9 +142,8 @@ This project showcases proficiency in:
 
 ## 🏫 Course Information
 
-**Course:** COMP 267 — Database Design  
-**Institution:** North Carolina Agricultural and Technical State University  
-**Semester:** Spring 2024  
+**Course:** Database Design  
+**Institution:** North Carolina Agricultural and Technical State University   
 
 ---
 
